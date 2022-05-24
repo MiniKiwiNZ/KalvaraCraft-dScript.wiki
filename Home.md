@@ -1,0 +1,4 @@
+# KalvaraCraft DenizenScript Repository
+Welcome to Kalvara! We believe that knowledge should be shared freely within the community so we make the scripts that power our server available to you for free forever with the hope that you will take any opportunity you can in the future to do the same. That's it! There's no catch!
+
+This collection of scripts is broken up into folders that represent different sub-projects. Each one has its own documentation and readme - PLEASE DO READ THE READMES, you will often find answers to common questions that we receive, or common questions that players have asked, and if you would like to contribute to the FAQ within the readmes, please don't hesitate to file a pull request. We appreciate your help!
